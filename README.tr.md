@@ -16,7 +16,7 @@ Sevdiğiniz bir filmi seçin; CineMatch ona üç açıdan benzeyen filmleri bulu
 - **45.346 film üzerinde hibrit sıralama:** anlamsal konu benzerliği, işbirlikçi filtreleme, oy sayısıyla ağırlıklandırılmış kalite puanı ve tür kesişimi tek skorda birleşir.
 - **Önerisiz film kalmaz:** SVD için yeterli oyu olmayan filmlerde içerik benzerliği devreye girer; katalogdaki her film için öneri üretilir.
 - **Çevrimdışı ölçüldü:** ayrılmış oylarla 5.000 MovieLens kullanıcısında varsayılan mod, kullanıcıların %19'una sonradan beğendikleri bir filmi öneriyor; bu, rastgele önerinin 14 katı. [Sonuçlar ve ödünleşimler](docs/EVALUATION.tr.md).
-- **Ayarlanabilir:** altı öneri modu ve benzerlik/kalite dengesi; hem arayüzde hem de OpenAPI belgeli, tipli REST API'de.
+- **Ayarlanabilir:** arayüzde dört öneri modu; OpenAPI belgeli, tipli REST API'de ek olarak iki tek sinyalli mod ve ayarlanabilir benzerlik/kalite dengesi.
 - **Güvenli çalışacak şekilde kurulu:** model dosyaları başlangıçta SHA-256 manifestiyle doğrulanır; sunucuda hız sınırı, nonce tabanlı içerik güvenliği politikası (CSP), izinli host denetimi ve sınırlı iş havuzları vardır. Önbellek dosyaları süreçler arası kilit ve atomik değiştirmeyle yazılır.
 - **Testli:** sentetik verilerle çalışan 100'den fazla Python ve JavaScript regresyon testi; GitHub Actions ile Ubuntu ve Windows'ta çalışır.
 - **Araştırma dahil:** [not defterleri](notebooks/README.md#türkçe) her modelin uygulamaya girmeden önce nasıl kurulup denendiğini gösterir.
