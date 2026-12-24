@@ -16,7 +16,7 @@ Pick a film you like and CineMatch finds films that match it in three ways: what
 - **Hybrid ranking over 45,346 films:** semantic plot similarity, collaborative filtering, a vote-weighted quality score and genre overlap, combined in one score.
 - **No dead ends:** films with too few ratings for SVD fall back to content similarity, so every film in the catalog gets recommendations.
 - **Measured offline:** on 5,000 MovieLens users with held-out ratings, the default mode recommends a film the user later liked to 19% of users, 14 times the random rate. [Results and trade-offs](docs/EVALUATION.md).
-- **Tunable:** six modes and an adjustable similarity/quality balance, available in the UI and through a typed REST API with OpenAPI docs.
+- **Tunable:** four modes in the UI; the typed REST API adds two single-signal modes and an adjustable similarity/quality balance, with OpenAPI docs.
 - **Built to run safely:** model files are checked against a SHA-256 manifest at startup; the server has rate limiting, a nonce-based Content Security Policy, a trusted-host check, bounded worker pools, and cache files written with cross-process locks and atomic replacement.
 - **Tested:** 100+ Python and JavaScript regression tests on synthetic fixtures, run by GitHub Actions on Ubuntu and Windows.
 - **Research included:** the [notebooks](notebooks/README.md) show how each model was built and evaluated before it went into the app.
